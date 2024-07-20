@@ -2,6 +2,7 @@
 import pyshorteners
 import requests
 
+print("It will work after putting your valid bitly access token")
 url = input("Long url: ")
 
 # Shorteners with API key
