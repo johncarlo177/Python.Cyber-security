@@ -7,10 +7,10 @@ import webbrowser
 total_breaks = 3
 break_count  = 0
 
-print("This program started at "+time.ctime() )
+print("This program started at (will take break after 30 minutes)" + time.ctime() )
 
 while(break_count < total_breaks):
-  time.sleep(1800)
+  time.sleep(1800) # 1800 seconds = 30 minutes
   webbrowser.open("http://www.aliencoders.org")
   break_count = break_count + 1
 

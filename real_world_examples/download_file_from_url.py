@@ -21,7 +21,7 @@ if len(sys.argv) == 2:
 
   # this regex would also work as it with positive lookbehind (?:[^/][\d\w\.-]+)$(?<=\.\w{3,4})
   # file name with extension
-  matched_file = re.search("(?=[\w\d-]+\.\w{3,4}$).+", file_url) # regex with positive lookahead
+  matched_file = re.search("(?=[\\w\\d-]+\\.\\w{3,4}$).+", file_url) # regex with positive lookahead
   if matched_file is not None:
     file_name_with_extension = matched_file.group(0)
   else:
