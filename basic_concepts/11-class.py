@@ -10,7 +10,6 @@ class Laptop:
         self.display = "1080p"
         self.battery = "60 WHr"
         self.storage = "256 GB SSD"
-    
 
     def setSpecifications(self,specs:dict):
         try:
@@ -35,9 +34,6 @@ class Laptop:
         print(f"Battery: {self.battery}")
         print(f"Storage: {self.storage}")
 
-
-
-
 """
 Single-level Inheritance
 (Child Class)
@@ -48,7 +44,7 @@ class GamingLaptop(Laptop):
         #Set the passed specs
         super().setSpecifications(specs)
 
-        # Gaming laptoip features (extra)
+        # Gaming laptop features (extra)
         self.refresh_rate = "144 Hz"
         self.response_time = "2ms"        
 
@@ -56,11 +52,6 @@ class GamingLaptop(Laptop):
         super().getSpecifications()
         print(f"Refresh Rate: {self.refresh_rate}")
         print(f"Response Time: {self.response_time}")
-
-
-
-
-
 
 if __name__ == "__main__":
 
@@ -74,6 +65,5 @@ if __name__ == "__main__":
     }
 
     #         "model": "ASUS TUF Gaming A15",
-
     gl = GamingLaptop(specs=gaming_specs)
     gl.getGamingSpecs()

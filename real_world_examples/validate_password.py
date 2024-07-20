@@ -13,7 +13,7 @@ passwords = ['JassiSidhu', 'Jassi Sidhu0$','JassiSidhu0$', 'Jalantu_123*', '12Fa
 special_chars = ['!', '@', '#', '$', '%', '^', '&', '*', '_']
 
 # Using Regular Expression
-pattern = '^((?=.*\d)(?=.*[a-z])(?=.*[A-Z])(?=.*[!@#$%^&*_])(?=.*[\S])[0-9a-zA-Z!@#$%^&*_]{8,20})$'
+pattern = '^((?=.*\\d)(?=.*[a-z])(?=.*[A-Z])(?=.*[!@#$%^&*_])(?=.*[\\S])[0-9a-zA-Z!@#$%^&*_]{8,20})$'
 for password in passwords:
     print(password)
     result = re.match(pattern,password)
