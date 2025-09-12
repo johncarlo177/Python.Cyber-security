@@ -3,6 +3,7 @@ import sys
 import validators
 from colorama import init, Fore, Back, Style
 
+# format
 init(autoreset=True)
 
 if len(sys.argv) == 2:
