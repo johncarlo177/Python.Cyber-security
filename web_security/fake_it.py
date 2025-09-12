@@ -1,5 +1,6 @@
 from faker import Faker
 
+# make faker
 faker = Faker()
 
 print(f'name: {faker.name()}')
